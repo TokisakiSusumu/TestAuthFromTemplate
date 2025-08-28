@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestAuthAuto", "TestAuthAuto\TestAuthAuto\TestAuthAuto.csproj", "{2B178BFF-E8E6-446E-81B5-49660E281FF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestAuthAuto.Client", "TestAuthAuto\TestAuthAuto.Client\TestAuthAuto.Client.csproj", "{2755C9AD-7D3A-4A2D-B8B2-5BD0C558FECF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B178BFF-E8E6-446E-81B5-49660E281FF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B178BFF-E8E6-446E-81B5-49660E281FF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B178BFF-E8E6-446E-81B5-49660E281FF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B178BFF-E8E6-446E-81B5-49660E281FF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2755C9AD-7D3A-4A2D-B8B2-5BD0C558FECF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2755C9AD-7D3A-4A2D-B8B2-5BD0C558FECF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2755C9AD-7D3A-4A2D-B8B2-5BD0C558FECF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2755C9AD-7D3A-4A2D-B8B2-5BD0C558FECF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E541079F-47D9-49D6-A01F-76C934A01E68}
+	EndGlobalSection
+EndGlobal
